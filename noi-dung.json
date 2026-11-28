@@ -1,6 +1,6 @@
 {
  "version": 9,
- "updated": "2026-10-18T05:41:19.382Z",
+ "updated": "2026-11-28T10:41:34.895Z",
  "settings": {
   "brandName": "HuyData",
   "legalName": "Hộ kinh doanh HuyData",
@@ -116,7 +116,7 @@
    "note": "Chuyển khoản xong, chụp màn hình gửi qua Zalo để HuyData gửi mã trong ngày."
   },
   "analytics": {
-   "ga4": "",
+   "ga4": "G-LS3LSBB407",
    "gsc": ""
   },
   "pinHash": "f500ed9d0f6e5595191c88e0b0352923e18e4416eed51922a28118ae971d6426"
