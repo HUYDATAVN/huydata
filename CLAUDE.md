@@ -4,8 +4,7 @@
 
 ## Hiện trạng: bản v9 (từ 10/2026)
 
-Định vị: **"Phần mềm và hỗ trợ sổ sách cho hộ kinh doanh, doanh nghiệp nhỏ"** (theo kế hoạch chiến lược v3, 07/10/2026).
-Phần mềm đứng trước (Hóa Đơn Pro, Kho Pro, Sổ Doanh Thu), gói Đồng hành đi sau.
+Định vị (từ 28/12/2026): **"Vận hành tinh gọn. Cùng người kinh doanh, từ khởi sự đến quản lý."** Thủ tục mở hộ kinh doanh, công ty; logo, bảng hiệu; phần mềm doanh thu, kho, hóa đơn. **Đã bỏ Gói Đồng hành**: không mời "kiểm tra sổ", "nhắc hạn"; `/dong-hanh/` chuyển hướng về `/dich-vu/`.
 
 **Mọi trang là HTML tĩnh**, không còn lớp phủ SPA. Bộ dựng `hd-build.js` biến `noi-dung.json` thành toàn bộ trang.
 
@@ -15,7 +14,7 @@ Phần mềm đứng trước (Hóa Đơn Pro, Kho Pro, Sổ Doanh Thu), gói Đ
 | `hd-build.js` | Bộ dựng trang (chạy trong trình duyệt và Node) | Code |
 | `giao-dien.css`, `site.js` | Giao diện, tiện ích nhỏ | Code |
 | `quan-tri/` | Trang quản trị (PIN → soạn → Đăng lên GitHub) | Code |
-| `index.html`, `phan-mem/…`, `dich-vu/…`, `dong-hanh/…`, `bai-viet/…`, `sitemap.xml`, `robots.txt`, `404.html` | Trang sinh ra | Trang quản trị sinh lại mỗi lần đăng |
+| `index.html`, `phan-mem/…`, `dich-vu/…`, `bai-viet/…`, `sitemap.xml`, `robots.txt`, `404.html` | Trang sinh ra | Trang quản trị sinh lại mỗi lần đăng |
 | `giai-phap/…`, `cong-cu/…` | Trang chuyển hướng địa chỉ cũ (noindex) | Sinh từ `redirects` trong noi-dung.json |
 | `van-ban/<slug>/index.html` | Văn bản HTML tải lên, giữ nguyên | Chỉ ghi lại khi chọn file mới |
 | `anh/` | Ảnh. `anh/v9/` là ảnh chụp phần mềm bằng dữ liệu MẪU | Trang quản trị tải ảnh lên |
@@ -27,7 +26,7 @@ Sửa code ở đó, `node tools/build.mjs` → `node tools/kiem-tra.mjs` → `t
 Thư viện kiến thức, không phải chỗ quảng cáo phần mềm. Chuyên mục (`blog.categories`, có trang `/bai-viet/chuyen-muc/<slug>/`, tự ẩn khi trống), nhãn "Dành cho" (`blog.audiences`), mỗi bài có `category`, `audience[]`, `facts[]` (khung Thông tin chính), `sources[]`, `product` (gợi ý công cụ, không bắt buộc). Bài `pillar:true` là **Cẩm nang** (mỗi chuyên mục một bài tổng quan): hiện ở khối "Cẩm nang trọng tâm", đứng đầu chuyên mục, các bài cùng chuyên mục tự dẫn về. Khối "Mới cập nhật" chỉ hiện khi > 6 bài và không lặp cẩm nang. Tìm bài + lọc chạy bằng site.js.
 
 ## Menu và dịch vụ
-`settings.nav[]`: mỗi mục có `label`, `href`, tùy chọn `auto` ("products" | "services" | "knowledge" — danh sách thả xuống tự lấy) và `children[]` (label, href, desc — thêm tay). Rê chuột/tab vào mục sẽ thả xuống (CSS thuần). Trang dịch vụ: `kind:"service"`, `parent:"dich-vu"`, `order`, `card{name,line,icon}`; khối `services` liệt kê tự động. Hub `/dich-vu/`; Đồng hành giữ địa chỉ `/dong-hanh/`.
+`settings.nav[]`: mỗi mục có `label`, `href`, tùy chọn `auto` ("products" | "services" | "knowledge" — danh sách thả xuống tự lấy) và `children[]` (label, href, desc — thêm tay). Rê chuột/tab vào mục sẽ thả xuống (CSS thuần). Trang dịch vụ: `kind:"service"`, `parent:"dich-vu"`, `order`, `card{name,line,icon}`; khối `services` liệt kê tự động. Hub `/dich-vu/`.
 
 ## Ảnh bìa bài viết
 `anh/v9/bia/<slug>.jpg` (1200×630, cũng là ảnh chia sẻ Zalo/Facebook). Vẽ từ khuôn `v9/tools/chup/bia.html` (minh họa SVG riêng từng bài, tông màu theo chuyên mục, bài Cẩm nang nền xanh thẫm) rồi `node tools/chup/bia.mjs`. Bài mới: thêm một mục vào `COVERS` + một hàm vào `ART`. Không dùng ảnh rập khuôn. Ảnh chia sẻ chung `anh/v9/og-*.jpg` (huydata, phan-mem, dich-vu, kien-thuc, van-ban) vẽ cùng khuôn (mục `og:true`); trang dùng `seo.image`, Kiến thức `blog.image`, Văn bản `docs.image`. Ảnh chụp phần mềm của 6 bài cũ nằm trong thân bài (`<figure>`).

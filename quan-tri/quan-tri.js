@@ -673,7 +673,7 @@ function zipMake(files){
 async function exportZip(){
   toast("Đang gom file…",8000);
   var files=HDB.build(content,{docRaw:function(s){return pendingDocs[s]||"";}});
-  var stat=["giao-dien.css","site.js","hd-build.js","favicon.svg","favicon.png","CNAME","quan-tri/index.html","quan-tri/quan-tri.js","quan-tri/quan-tri.css"];
+  var stat=["giao-dien.css","site.js","hd-build.js","favicon.svg","favicon.png","favicon.ico","CNAME","quan-tri/index.html","quan-tri/quan-tri.js","quan-tri/quan-tri.css"];
   for(var i=0;i<stat.length;i++){ try{ var r=await fetch("/"+stat[i],{cache:"no-store"}); if(r.ok) files.push({name:stat[i],bytes:new Uint8Array(await r.arrayBuffer())}); }catch(_){} }
   files.push({name:".nojekyll",data:""});
   downloadBlob("huydata-site_"+today()+".zip",zipMake(files)); toast("Đã tải "+files.length+" file (.zip). Ảnh trong thư mục anh/ không kèm trong gói.",6000);

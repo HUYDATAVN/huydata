@@ -21,7 +21,7 @@ function today(){ return new Date().toISOString().slice(0,10); }
 function readMinutes(html){ return Math.max(1,Math.round(txt(html).split(/\s+/).filter(Boolean).length/220)); }
 
 /* ---------------- Biểu tượng (SVG nét) ---------------- */
-var LOGO='<svg viewBox="0 0 180 180" aria-hidden="true"><rect width="180" height="180" rx="40" fill="#102A1D"/><line x1="50" y1="36" x2="50" y2="144" stroke="#74C69D" stroke-width="16" stroke-linecap="round"/><line x1="130" y1="36" x2="130" y2="144" stroke="#74C69D" stroke-width="16" stroke-linecap="round"/><line x1="50" y1="90" x2="130" y2="90" stroke="#2DD4A8" stroke-width="16" stroke-linecap="round"/><circle cx="50" cy="36" r="14" fill="#B7E4C7"/><circle cx="130" cy="36" r="14" fill="#2DD4A8"/><circle cx="50" cy="144" r="14" fill="#2DD4A8"/><circle cx="130" cy="144" r="14" fill="#B7E4C7"/><circle cx="90" cy="90" r="12" fill="#40916C"/></svg>';
+var LOGO='<svg aria-hidden="true" viewBox="120 120 272 272"><path d="M140 128H229V218A27 27 0 0 0 283 218V128H292A84 84 0 0 1 376 212V300A84 84 0 0 1 292 384H283V294A27 27 0 0 0 229 294V384H140Z" fill="#0D3B2E" stroke="#0D3B2E" stroke-width="8" stroke-linejoin="round"/></svg>';
 var ZALO='<img class="zic" src="/anh/v9/zalo.png" alt="" width="24" height="23" decoding="async">';
 var P={
   calculator:'<rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M8 6.5h8M8 11h.01M12 11h.01M16 11h.01M8 14.5h.01M12 14.5h.01M16 14.5h.01M8 18h.01M12 18h4"/>',
@@ -129,7 +129,7 @@ function footer(c){
   var ga=has(s.analytics&&s.analytics.ga4), privacy=pages(c).filter(function(p){return p.id==="quyen-rieng-tu";})[0];
   return '<footer class="ft"><div class="wrap">'+
     '<div class="ft-grid">'+
-      '<div><div class="ft-brand">'+LOGO+'<b>'+esc(s.brandName)+'</b></div><p class="ft-scope">'+esc(s.footerNote)+'</p></div>'+
+      '<div><div class="ft-brand">'+LOGO.replace(/#0D3B2E/g,"#FFD24A")+'<b>'+esc(s.brandName)+'</b></div><p class="ft-scope">'+esc(s.footerNote)+'</p></div>'+
       (prods?'<div><h2>Phần mềm</h2><ul>'+prods+'</ul></div>':'')+
       (more?'<div><h2>'+esc(s.brandName)+'</h2><ul>'+more+'</ul></div>':'')+
       '<div><h2>Liên hệ</h2><ul>'+
@@ -176,7 +176,7 @@ function layout(c,o){
   '<meta name="twitter:card" content="'+(img?'summary_large_image':'summary')+'">\n'+
   '<meta http-equiv="Content-Security-Policy" content="'+csp+'">\n'+
   '<meta name="referrer" content="strict-origin-when-cross-origin">\n<meta name="color-scheme" content="light">\n<meta name="theme-color" content="#1A3D2B">\n'+
-  '<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="/favicon.png" type="image/png">\n<link rel="apple-touch-icon" href="/favicon.png">\n'+
+  '<link rel="icon" href="/favicon.ico" sizes="32x32">\n<link rel="icon" href="/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="/favicon.png" type="image/png">\n<link rel="apple-touch-icon" href="/favicon.png">\n'+
   '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'+
   '<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;display=swap" rel="stylesheet">\n'+
   '<link rel="stylesheet" href="/giao-dien.css?v='+VERSION+'">\n'+
@@ -563,7 +563,7 @@ function renderRedirect(c,r){
   var to=absUrl(c,r.to);
   return '<!DOCTYPE html>\n<html lang="vi"><head>\n<meta charset="UTF-8">\n<title>Trang đã chuyển — '+esc(c.settings.brandName)+'</title>\n'+
     '<link rel="canonical" href="'+esc(to)+'">\n<meta name="robots" content="noindex,follow">\n<meta http-equiv="refresh" content="0; url='+esc(r.to)+'">\n</head>\n'+
-    '<body style="font-family:system-ui,sans-serif;padding:32px;font-size:18px">\n<p>Trang này đã chuyển sang địa chỉ mới: <a href="'+esc(r.to)+'">'+esc(to)+'</a></p>\n</body></html>\n';
+    '<body style="font-family:system-ui,sans-serif;padding:32px;font-size:18px">\n<p>Trang này đã chuyển sang địa chỉ mới: <a href="'+esc(r.to)+'">'+esc(r.label||to)+'</a></p>\n</body></html>\n';
 }
 
 /* ---------------- Sitemap, robots ---------------- */
