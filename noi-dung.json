@@ -1,6 +1,6 @@
 {
  "version": 9,
- "updated": "2026-12-28T12:02:45.672Z",
+ "updated": "2026-12-28T12:15:51.867Z",
  "settings": {
   "brandName": "HuyData",
   "legalName": "Hộ kinh doanh HuyData",
@@ -140,7 +140,7 @@
      },
      {
       "label": "Tôi đang kinh doanh",
-      "sub": "Thủ tục mở tiệm, mở công ty và phần mềm quản lý",
+      "sub": "Thủ tục mở cơ sở kinh doanh, mở công ty và phần mềm quản lý",
       "href": "/dich-vu/",
       "icon": "store",
       "style": "outline"
@@ -189,7 +189,7 @@
     {
      "type": "services",
      "title": "Dịch vụ HuyData hỗ trợ anh chị",
-     "intro": "Mới mở tiệm, mở công ty, HuyData giúp anh chị lo phần hồ sơ, rồi hướng dẫn những việc cần làm tiếp theo.",
+     "intro": "Mới mở cơ sở, mở công ty, HuyData giúp anh chị lo phần hồ sơ, rồi hướng dẫn những việc cần làm tiếp theo.",
      "moreLabel": "Xem chi tiết"
     },
     {
@@ -968,7 +968,7 @@
    "blocks": [
     {
      "type": "text",
-     "html": "<p><strong>Cô chú, anh chị muốn đăng ký hộ kinh doanh nhưng ngại thủ tục, hồ sơ và phải đi lại nhiều lần?</strong></p><p>HuyData hỗ trợ đăng ký hộ kinh doanh cho cô chú, anh chị đang chuẩn bị mở tạp hóa, quán ăn, tiệm sửa chữa, cửa hàng, cơ sở dịch vụ hoặc các hoạt động kinh doanh cá thể khác.</p><p>Thay vì phải tự tìm hiểu từng loại giấy tờ, đi nộp hồ sơ rồi theo dõi kết quả, cô chú anh chị chỉ cần cung cấp thông tin cần thiết. HuyData thực hiện các thủ tục đăng ký theo phạm vi đã thống nhất và theo dõi hồ sơ đến khi có kết quả.</p>"
+     "html": "<p><strong>Cô chú, anh chị muốn đăng ký hộ kinh doanh nhưng ngại thủ tục, hồ sơ và phải đi lại nhiều lần?</strong></p><p>HuyData hỗ trợ đăng ký hộ kinh doanh cho cô chú, anh chị đang chuẩn bị mở tạp hóa, quán ăn, cơ sở sửa chữa, cửa hàng, cơ sở dịch vụ hoặc các hoạt động kinh doanh cá thể khác.</p><p>Thay vì phải tự tìm hiểu từng loại giấy tờ, đi nộp hồ sơ rồi theo dõi kết quả, cô chú anh chị chỉ cần cung cấp thông tin cần thiết. HuyData thực hiện các thủ tục đăng ký theo phạm vi đã thống nhất và theo dõi hồ sơ đến khi có kết quả.</p>"
     },
     {
      "type": "steps",
@@ -998,7 +998,7 @@
     {
      "type": "text",
      "title": "Phù hợp với hộ kinh doanh cá thể",
-     "html": "<p>Hiện tại HuyData tập trung hỗ trợ đăng ký hộ kinh doanh, phù hợp với các trường hợp như:</p><ul><li>Mở cửa hàng, cửa hiệu kinh doanh.</li><li>Mở quán ăn, quán cà phê và các cơ sở dịch vụ.</li><li>Mở tiệm tạp hóa, cửa hàng bán lẻ.</li><li>Mở tiệm sửa chữa, điện thoại, phụ kiện.</li><li>Các trường hợp khác thuộc phạm vi đăng ký hộ kinh doanh.</li></ul><p>Trước khi thực hiện, HuyData sẽ trao đổi cụ thể về trường hợp của cô chú anh chị để xác định hồ sơ và thủ tục cần thiết.</p>"
+     "html": "<p>Hiện tại HuyData tập trung hỗ trợ đăng ký hộ kinh doanh, phù hợp với các trường hợp như:</p><ul><li>Mở cửa hàng, cửa hiệu kinh doanh.</li><li>Mở quán ăn, quán cà phê và các cơ sở dịch vụ.</li><li>Mở cửa hàng tạp hóa, cửa hàng bán lẻ.</li><li>Mở cơ sở sửa chữa, điện thoại, phụ kiện.</li><li>Các trường hợp khác thuộc phạm vi đăng ký hộ kinh doanh.</li></ul><p>Trước khi thực hiện, HuyData sẽ trao đổi cụ thể về trường hợp của cô chú anh chị để xác định hồ sơ và thủ tục cần thiết.</p>"
     },
     {
      "type": "text",
@@ -1057,7 +1057,7 @@
    "hero": {
     "eyebrow": "Dịch vụ HuyData",
     "h1": "Thủ tục mở hộ kinh doanh, công ty",
-    "sub": "Mới mở tiệm có nhiều việc phải làm cùng lúc. HuyData giúp anh chị lo phần hồ sơ, rồi hướng dẫn những việc cần làm tiếp theo để ngày khai trương nhẹ đầu hơn. Anh chị cần logo, danh thiếp hay mẫu bảng hiệu, HuyData làm cùng lúc.",
+    "sub": "Mới mở cơ sở có nhiều việc phải làm cùng lúc. HuyData giúp anh chị lo phần hồ sơ, rồi hướng dẫn những việc cần làm tiếp theo để ngày khai trương nhẹ đầu hơn. Anh chị cần logo, danh thiếp hay mẫu bảng hiệu, HuyData làm cùng lúc.",
     "doors": [
      {
       "label": "Nhắn Zalo để được tư vấn",
