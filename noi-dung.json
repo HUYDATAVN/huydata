@@ -26,10 +26,15 @@
    "address": "Ấp Bình An, xã Chợ Lách, tỉnh Vĩnh Long",
    "owner": "Trần Quang Huy"
   },
-  "ogImage": "/anh/v9/og-huydata.jpg",
+  "ogImage": "/anh/v10/og-huydata.jpg",
   "postCtaTitle": "Anh chị cần hỗ trợ thêm?",
   "postCta": "Nếu còn thắc mắc về nội dung bài viết hoặc muốn biết phần mềm nào phù hợp với công việc của mình, anh chị cứ nhắn Zalo, HuyData sẵn lòng giải đáp.",
   "nav": [
+   {
+    "label": "Khởi sự",
+    "href": "/dich-vu/",
+    "auto": "services"
+   },
    {
     "label": "Phần mềm",
     "href": "/phan-mem/",
@@ -43,11 +48,6 @@
     ]
    },
    {
-    "label": "Dịch vụ",
-    "href": "/dich-vu/",
-    "auto": "services"
-   },
-   {
     "label": "Kiến thức",
     "href": "/bai-viet/",
     "auto": "knowledge",
@@ -56,38 +56,27 @@
       "label": "Tất cả bài viết",
       "href": "/bai-viet/",
       "desc": "Thư viện kiến thức thuế, hóa đơn, sổ sách và kinh doanh."
+     },
+     {
+      "label": "Văn bản",
+      "href": "/van-ban/",
+      "desc": "Văn bản thuế, kế toán được biên soạn lại, có mục lục."
      }
     ]
    },
    {
-    "label": "Văn bản",
-    "href": "/van-ban/"
+    "label": "Hỏi đáp",
+    "href": "/#hoi-dap"
    },
    {
     "label": "Giới thiệu",
     "href": "/gioi-thieu/"
-   },
-   {
-    "label": "Liên hệ",
-    "href": "/lien-he/"
    }
   ],
   "footerLinks": [
    {
-    "label": "Dịch vụ",
-    "href": "/dich-vu/"
-   },
-   {
-    "label": "Thành lập hộ kinh doanh",
-    "href": "/dich-vu/thanh-lap-ho-kinh-doanh/"
-   },
-   {
-    "label": "Thành lập doanh nghiệp",
-    "href": "/dich-vu/thanh-lap-doanh-nghiep/"
-   },
-   {
-    "label": "Cách mua",
-    "href": "/mua/"
+    "label": "Giới thiệu",
+    "href": "/gioi-thieu/"
    },
    {
     "label": "Kiến thức",
@@ -98,8 +87,12 @@
     "href": "/van-ban/"
    },
    {
-    "label": "Giới thiệu",
-    "href": "/gioi-thieu/"
+    "label": "Cách mua",
+    "href": "/mua/"
+   },
+   {
+    "label": "Liên hệ",
+    "href": "/lien-he/"
    }
   ],
   "payment": {
@@ -115,7 +108,11 @@
    "ga4": "G-LS3LSBB407",
    "gsc": ""
   },
-  "pinHash": "f500ed9d0f6e5595191c88e0b0352923e18e4416eed51922a28118ae971d6426"
+  "pinHash": "f500ed9d0f6e5595191c88e0b0352923e18e4416eed51922a28118ae971d6426",
+  "footerService": {
+   "label": "Logo, bảng hiệu",
+   "href": "/dich-vu/"
+  }
  },
  "pages": [
   {
@@ -129,125 +126,93 @@
    },
    "hero": {
     "h1": "Vận hành tinh gọn",
+    "mark": "tinh gọn",
+    "scene": "soi-chi",
     "sub": "Cùng người kinh doanh, từ khởi sự đến quản lý.",
     "doors": [
      {
-      "label": "Tôi làm kế toán",
-      "sub": "Phần mềm tải hóa đơn, làm kho cho nhiều mã số thuế",
-      "href": "/phan-mem/",
-      "icon": "calculator",
+      "label": "Nhắn Zalo 0917 324 328",
+      "href": "zalo",
       "style": "primary"
      },
      {
-      "label": "Tôi đang kinh doanh",
-      "sub": "Thủ tục mở cơ sở kinh doanh, mở công ty và phần mềm quản lý",
-      "href": "/dich-vu/",
-      "icon": "store",
+      "label": "Xem HuyData giúp việc gì",
+      "href": "#khoi-su",
       "style": "outline"
      }
-    ],
-    "image": {
-     "src": "/anh/v9/hoa-don-pro-bang-ke.jpg",
-     "alt": "Hóa Đơn Pro đang hiện bảng kê hóa đơn mua vào, mỗi hóa đơn có nhãn trạng thái (dữ liệu mẫu)",
-     "frame": "laptop",
-     "w": 1280,
-     "h": 800
-    }
+    ]
    },
    "blocks": [
     {
-     "type": "products",
-     "title": "Ba phần mềm giúp anh chị gánh bớt việc mỗi tháng",
-     "intro": "Tải hóa đơn, làm kho, ghi doanh thu là những việc tháng nào cũng phải làm lại từ đầu. HuyData làm ba phần mềm để anh chị làm những việc này nhanh hơn, ít sai sót hơn, và dữ liệu nối được với nhau mà không phải nhập lại.",
-     "moreLabel": "Xem chi tiết",
-     "zaloLabel": "Nhận bản dùng thử"
-    },
-    {
      "type": "cards",
-     "tone": "mist",
-     "cols": 3,
-     "title": "Dữ liệu của khách luôn nằm trong tay anh chị",
-     "intro": "Chúng tôi hiểu cảm giác lo lắng khi phải đưa mật khẩu cổng thuế của khách cho người khác giữ. Vì vậy, phần mềm HuyData được làm để chạy ngay trên máy tính của anh chị.",
+     "look": "chang",
+     "anchor": "khoi-su",
+     "cols": 2,
+     "title": "Anh chị đang ở chặng nào?",
      "items": [
       {
-       "icon": "monitor",
-       "title": "Chạy ngay trên máy của anh chị",
-       "text": "<p>Hóa Đơn Pro và Kho Pro được cài trên máy tính của anh chị, không cần đăng ký tài khoản, không phụ thuộc vào máy chủ bên ngoài.</p>"
+       "title": "Khởi sự",
+       "text": "<p>Sắp mở cơ sở kinh doanh, mở công ty mà chưa biết bắt đầu từ giấy tờ nào.</p><ul><li><a href=\"/dich-vu/thanh-lap-ho-kinh-doanh/\">Mở hộ kinh doanh</a><p>Tư vấn ngành nghề, chuẩn bị hồ sơ và theo dõi tới khi nhận giấy chứng nhận.</p></li><li><a href=\"/dich-vu/thanh-lap-doanh-nghiep/\">Mở công ty</a><p>Tư vấn loại hình, chuẩn bị hồ sơ và hướng dẫn những việc cần làm sau khi có giấy chứng nhận.</p></li><li><a href=\"/dich-vu/\">Logo, danh thiếp, bảng hiệu</a><p>Làm cùng lúc với hồ sơ, anh chị chỉ cần trao đổi một nơi.</p></li></ul>"
       },
       {
-       "icon": "lock",
-       "title": "Mật khẩu không gửi đi đâu",
-       "text": "<p>Nếu anh chị muốn nhớ mật khẩu cho tiện, phần mềm sẽ mã hóa và lưu ngay trên máy. Mã xác nhận do anh chị tự nhập trên cổng thuế.</p>"
-      },
-      {
-       "icon": "folder",
-       "title": "Hồ sơ gọn gàng, dễ tìm lại",
-       "text": "<p>Hóa đơn tải về được xếp sẵn theo mã số thuế, theo loại và theo năm trong thư mục anh chị chọn, ba tháng sau vẫn tìm ra ngay.</p>"
+       "title": "Quản lý",
+       "text": "<p>Cơ sở đang hoạt động, cần biết bán được bao nhiêu, hàng còn bao nhiêu.</p><ul><li><a href=\"/phan-mem/so-doanh-thu/\">Sổ Doanh Thu</a><p>Ghi tiền bán hàng ngay trên điện thoại.</p></li><li><a href=\"/phan-mem/kho-pro/\">Kho Pro</a><p>Theo dõi hàng nhập, xuất, tồn từ hóa đơn.</p></li><li><a href=\"/phan-mem/tai-hoa-don/\">Hóa Đơn Pro</a><p>Tải hóa đơn điện tử về một chỗ, lúc cần tìm ra ngay.</p></li></ul>"
       }
      ]
     },
     {
-     "type": "services",
-     "title": "Dịch vụ HuyData hỗ trợ anh chị",
-     "intro": "Mới mở cơ sở, mở công ty, HuyData giúp anh chị lo phần hồ sơ, rồi hướng dẫn những việc cần làm tiếp theo.",
-     "moreLabel": "Xem chi tiết"
-    },
-    {
-     "type": "stories",
-     "title": "Khách hàng nói gì về HuyData",
-     "intro": "Những chia sẻ dưới đây là của các hộ kinh doanh đang làm việc cùng HuyData. Mỗi lời kể đều đã được chủ hộ xem lại và đồng ý cho đăng."
-    },
-    {
-     "type": "cards",
+     "type": "products",
+     "look": "lon",
      "tone": "mist",
+     "anchor": "phan-mem",
+     "title": "Ba phần mềm, mỗi phần mềm lo một việc",
+     "ids": [
+      "so-doanh-thu",
+      "kho-pro",
+      "tai-hoa-don"
+     ]
+    },
+    {
+     "type": "steps",
      "cols": 3,
-     "title": "Tra cứu nhanh",
-     "intro": "Những cẩm nang được nhiều anh chị tìm đọc, cùng kho văn bản thuế, kế toán đã biên soạn lại cho dễ tra cứu.",
+     "title": "Làm việc cùng HuyData",
      "items": [
       {
-       "icon": "book",
-       "title": "Cẩm nang thuế hộ kinh doanh 2026",
-       "text": "<p>Những thay đổi chính từ năm 2026 và các việc hộ kinh doanh cần làm theo từng mức doanh thu.</p>",
-       "link": "/bai-viet/thue-ho-kinh-doanh-2026/",
-       "linkLabel": "Đọc cẩm nang"
+       "title": "Kể việc đang cần",
+       "text": "Anh chị nhắn Zalo hoặc gọi điện, chia sẻ ngắn gọn công việc của mình."
       },
       {
-       "icon": "file",
-       "title": "Cẩm nang hóa đơn điện tử",
-       "text": "<p>Ai phải dùng hóa đơn điện tử, lập khi nào, xử lý sai sót ra sao và lưu trữ thế nào cho đúng.</p>",
-       "link": "/bai-viet/hoa-don-dien-tu-cam-nang/",
-       "linkLabel": "Đọc cẩm nang"
+       "title": "Biết trước chi phí",
+       "text": "HuyData nói rõ những việc sẽ làm và báo chi phí trước khi bắt đầu."
       },
       {
-       "icon": "search",
-       "title": "Tra cứu văn bản",
-       "text": "<p>Văn bản thuế, kế toán quan trọng được biên soạn lại, có mục lục để anh chị tra cứu nhanh.</p>",
-       "link": "/van-ban/",
-       "linkLabel": "Xem văn bản"
+       "title": "Làm và chỉ tận tay",
+       "text": "Hỗ trợ từ xa qua Zalo, điện thoại, và đến tận nơi tại Vĩnh Long khi cần."
       }
      ]
     },
     {
      "type": "posts",
-     "title": "Kiến thức mới cập nhật",
-     "intro": "Chính sách thuế, hóa đơn điện tử, sổ sách và kinh nghiệm kinh doanh, được HuyData giải thích dễ hiểu, kèm cách áp dụng vào công việc hằng ngày.",
-     "limit": 3,
-     "moreLabel": "Vào thư viện Kiến thức"
+     "anchor": "kien-thuc",
+     "title": "Đọc trước khi bắt tay làm",
+     "limit": 5,
+     "slugs": [
+      "ho-kinh-doanh-hay-cong-ty",
+      "thu-tuc-dang-ky-ho-kinh-doanh-2026",
+      "thu-tuc-thanh-lap-cong-ty-tnhh-mot-thanh-vien",
+      "kiem-ke-kho-cuoi-nam",
+      "thue-ho-kinh-doanh-2026"
+     ],
+     "moreLabel": "Xem tất cả bài viết"
     },
     {
      "type": "faq",
-     "title": "Những câu hỏi anh chị thường gặp",
+     "anchor": "hoi-dap",
+     "open": true,
+     "title": "Câu hỏi thường gặp",
      "items": [
       {
-       "q": "HuyData là ai?",
-       "a": "HuyData có trụ sở tại xã Chợ Lách, tỉnh Vĩnh Long. Chúng tôi làm phần mềm sổ sách, hóa đơn và trực tiếp hướng dẫn khách hàng sử dụng, để việc ghi chép và quản lý số liệu trở nên nhẹ nhàng, chính xác hơn."
-      },
-      {
-       "q": "Phần mềm chạy trên máy gì?",
-       "a": "Hóa Đơn Pro và Kho Pro chạy trên máy tính Windows. Sổ Doanh Thu chạy trên điện thoại Android. Nếu anh chị chưa chắc máy của mình có dùng được hay không, cứ nhắn Zalo, HuyData sẽ kiểm tra giúp."
-      },
-      {
-       "q": "Tôi có được dùng thử trước khi mua không?",
+       "q": "Tôi có được dùng thử phần mềm trước khi mua không?",
        "a": "Có. Cả ba phần mềm đều có bản dùng thử để anh chị làm thử với công việc thật trước khi quyết định. Anh chị nhắn Zalo, HuyData sẽ gửi bản cài kèm hướng dẫn cài đặt."
       },
       {
@@ -255,35 +220,24 @@
        "a": "Với Hóa Đơn Pro và Kho Pro, dữ liệu nằm ngay trên máy tính của anh chị. Với Sổ Doanh Thu, sổ nằm trên điện thoại của anh chị."
       },
       {
-       "q": "HuyData có chia sẻ dữ liệu của khách hàng không?",
-       "a": "Không. HuyData không bán và không chia sẻ dữ liệu của khách hàng cho bất kỳ ai."
-      },
-      {
-       "q": "Ở xa Vĩnh Long có sử dụng được không?",
+       "q": "Ở xa Vĩnh Long có được hỗ trợ không?",
        "a": "Được. HuyData hướng dẫn qua Zalo, điện thoại hoặc chia sẻ màn hình. Với khách ở gần, người của HuyData có thể đến tận nơi hỗ trợ."
       },
       {
        "q": "Khi quy định thay đổi, phần mềm có được cập nhật không?",
        "a": "Có. Hóa Đơn Pro tự kiểm tra bản mới mỗi khi mở lên. Khi mẫu biểu hoặc quy định thay đổi, HuyData cập nhật phần mềm và thông báo cho khách hàng qua Zalo."
       }
-     ],
-     "tone": "mist"
+     ]
     },
     {
      "type": "cta",
-     "title": "Anh chị cần tư vấn? HuyData luôn sẵn lòng",
-     "text": "Anh chị chỉ cần nhắn Zalo hoặc gọi 0917 324 328 và kể ngắn gọn công việc đang làm. HuyData sẽ tư vấn phần mềm hoặc dịch vụ phù hợp, hoàn toàn không ràng buộc.",
+     "title": "Đang rối chỗ nào, anh chị cứ kể",
+     "text": "Nhắn Zalo và kể ngắn gọn công việc đang làm. HuyData tư vấn phần phù hợp, hoàn toàn không ràng buộc.",
      "buttons": [
       {
-       "label": "Nhắn Zalo ngay",
+       "label": "Nhắn Zalo 0917 324 328",
        "href": "zalo",
        "style": "zalo"
-      },
-      {
-       "label": "Gọi 0917 324 328",
-       "href": "tel",
-       "style": "light",
-       "icon": "phone"
       }
      ]
     }
@@ -416,14 +370,16 @@
    "card": {
     "name": "Hóa Đơn Pro",
     "line": "Tải hóa đơn mua vào, bán ra cho nhiều mã số thuế, ra bảng kê Excel và chỉ ra hóa đơn cần chứng từ thanh toán.",
-    "for": "Kế toán",
+    "for": "Kế toán, công ty nhỏ",
     "platform": "Máy tính Windows",
     "os": "Windows",
     "price": "Liên hệ",
     "image": {
      "src": "/anh/v9/hoa-don-pro-bang-ke.jpg",
      "alt": "Hóa Đơn Pro đang hiện bảng kê hóa đơn mua vào, mỗi hóa đơn có nhãn trạng thái (dữ liệu mẫu)"
-    }
+    },
+    "head": "Hóa đơn nằm gọn một chỗ",
+    "more": "Hóa Đơn Pro tải hóa đơn mua vào, bán ra, ra bảng kê Excel và xếp sẵn theo từng năm."
    },
    "seo": {
     "title": "Hóa Đơn Pro: tải hóa đơn điện tử hàng loạt, ra bảng kê Excel",
@@ -638,14 +594,16 @@
    "card": {
     "name": "Kho Pro",
     "line": "Từ hóa đơn XML ra nhập – xuất – tồn, giá vốn và phiếu kho, giảm hẳn việc làm kho bằng tay.",
-    "for": "Kế toán, hộ có kho hàng",
+    "for": "Cơ sở có kho hàng, kế toán",
     "platform": "Máy tính Windows",
     "os": "Windows",
     "price": "Liên hệ",
     "image": {
      "src": "/anh/v9/kho-pro-nhap-xuat-ton.jpg",
      "alt": "Kho Pro hiện báo cáo nhập – xuất – tồn và giá vốn bình quân (dữ liệu mẫu)"
-    }
+    },
+    "head": "Biết hàng còn bao nhiêu",
+    "more": "Kho Pro lấy số liệu từ hóa đơn XML, ra bảng nhập, xuất, tồn, giá vốn và phiếu kho."
    },
    "seo": {
     "title": "Kho Pro: từ hóa đơn XML ra nhập – xuất – tồn và giá vốn",
@@ -817,7 +775,7 @@
    "card": {
     "name": "Sổ Doanh Thu",
     "line": "Ứng dụng ghi doanh thu cho hộ kinh doanh: chọn hoặc nói tên món hàng, bấm số tiền là xong.",
-    "for": "Hộ kinh doanh",
+    "for": "Chủ cơ sở, hộ kinh doanh",
     "platform": "Điện thoại Android",
     "os": "Android",
     "price": "Liên hệ",
@@ -826,7 +784,9 @@
      "src": "/anh/v9/so-doanh-thu-ghi.jpg",
      "alt": "App Sổ Doanh Thu trên điện thoại: màn hình ghi doanh thu có nút micro và bàn phím số to",
      "fit": "contain"
-    }
+    },
+    "head": "Bán xong, bấm số tiền là có sổ",
+    "more": "Với Sổ Doanh Thu, cô chú, anh chị chọn hoặc nói tên món hàng, bấm số tiền rồi lưu. Cuối tháng ứng dụng tự cộng sổ, khỏi ngồi nhớ lại."
    },
    "seo": {
     "title": "Sổ Doanh Thu: app ghi doanh thu hằng ngày cho hộ kinh doanh",
@@ -2420,9 +2380,9 @@
     "pillar": true,
     "date": "2026-10-08",
     "published": true,
-    "cover": "/anh/v9/bia/ho-kinh-doanh-hay-cong-ty.jpg",
+    "cover": "/anh/v10/bia/ho-kinh-doanh-hay-cong-ty.jpg",
     "coverFit": "",
-    "coverAlt": "",
+    "coverAlt": "Hai cánh cửa cạnh nhau: cửa gỗ vàng có mái hiên của cơ sở nhỏ và cửa kính của công ty",
     "coverHint": "",
     "product": "thanh-lap-doanh-nghiep",
     "body": "<p>Khi chuẩn bị mở cửa hàng hay bắt đầu một công việc kinh doanh, nhiều anh chị băn khoăn nên đăng ký hộ kinh doanh cho đơn giản, hay thành lập công ty cho bài bản. Mỗi mô hình có ưu điểm riêng, và lựa chọn đúng ngay từ đầu sẽ giúp anh chị tiết kiệm nhiều thời gian, chi phí về sau.</p>\n<p>Cẩm nang này so sánh hai mô hình phổ biến nhất là <strong>hộ kinh doanh</strong> và <strong>công ty trách nhiệm hữu hạn (TNHH)</strong>, kèm gợi ý cho từng trường hợp.</p>\n<h2>Hai mô hình khác nhau ở điểm cốt lõi nào</h2>\n<p><strong>Hộ kinh doanh</strong> do một cá nhân hoặc các thành viên hộ gia đình đăng ký thành lập, và chịu trách nhiệm bằng <strong>toàn bộ tài sản</strong> của mình đối với hoạt động kinh doanh. Hộ kinh doanh không có tư cách pháp nhân.</p>\n<p><strong>Công ty TNHH</strong> là một pháp nhân độc lập. Chủ sở hữu hoặc các thành viên chịu trách nhiệm về các khoản nợ của công ty <strong>trong phạm vi số vốn đã góp</strong>. Tài sản của công ty tách biệt với tài sản riêng của chủ sở hữu.</p>\n<p>Điểm khác biệt này ảnh hưởng tới mức độ rủi ro, cách làm việc với đối tác và khả năng mở rộng về sau.</p>\n<h2>So sánh theo từng tiêu chí</h2>\n<table><thead><tr><th>Tiêu chí</th><th>Hộ kinh doanh</th><th>Công ty TNHH</th></tr></thead><tbody><tr><td>Trách nhiệm</td><td>Bằng toàn bộ tài sản của chủ hộ</td><td>Trong phạm vi vốn góp</td></tr><tr><td>Tư cách pháp nhân</td><td>Không</td><td>Có</td></tr><tr><td>Nơi đăng ký</td><td>Cơ quan đăng ký kinh doanh cấp xã</td><td>Cơ quan đăng ký kinh doanh cấp tỉnh</td></tr><tr><td>Thủ tục thành lập</td><td>Đơn giản, hồ sơ ít</td><td>Nhiều giấy tờ hơn, cần điều lệ công ty</td></tr><tr><td>Thuế</td><td>Doanh thu từ 1 tỷ đồng/năm trở xuống không phải nộp thuế GTGT, TNCN</td><td>Thực hiện thuế GTGT và các nghĩa vụ của doanh nghiệp; doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế TNDN</td></tr><tr><td>Hóa đơn điện tử</td><td>Bắt buộc khi doanh thu trên 1 tỷ đồng/năm</td><td>Sử dụng hóa đơn điện tử khi bán hàng</td></tr><tr><td>Sổ sách</td><td>Theo Thông tư 152/2025, mẫu sổ gọn</td><td>Theo chế độ kế toán doanh nghiệp (siêu nhỏ hoặc nhỏ và vừa)</td></tr><tr><td>Làm việc với khách hàng là doanh nghiệp</td><td>Hạn chế hơn</td><td>Thuận lợi, dễ ký hợp đồng lớn</td></tr><tr><td>Huy động vốn, mở rộng</td><td>Hạn chế</td><td>Linh hoạt hơn (thêm thành viên góp vốn…)</td></tr></tbody></table>\n<p><strong>Về thuế thu nhập doanh nghiệp.</strong> Từ kỳ tính thuế năm 2026, doanh nghiệp, tổ chức thành lập theo pháp luật Việt Nam có <strong>tổng doanh thu năm từ 1 tỷ đồng trở xuống được miễn thuế thu nhập doanh nghiệp</strong> (Nghị định 141/2026/NĐ-CP, bổ sung vào Nghị định 320/2025/NĐ-CP). Doanh thu được xác định theo tờ khai quyết toán thuế TNDN của năm trước. Doanh nghiệp mới thành lập, dự kiến doanh thu trong năm không quá 1 tỷ đồng thì không phải tạm nộp thuế TNDN. Ưu đãi này không áp dụng với công ty con, công ty liên kết mà doanh nghiệp có quan hệ liên kết không đáp ứng điều kiện. Nhờ vậy, doanh nghiệp nhỏ mới khởi đầu cũng nhẹ gánh thuế hơn trước, khoảng cách với hộ kinh doanh về nghĩa vụ thuế được thu hẹp.</p>\n<h2>Khi nào nên chọn hộ kinh doanh</h2>\n<p>Hộ kinh doanh phù hợp khi:</p>\n<ul><li>Quy mô nhỏ, bán hàng chủ yếu cho người tiêu dùng tại địa phương, như tạp hóa, quán ăn, tiệm sửa chữa, cửa hàng vật tư.</li><li>Doanh thu dự kiến không quá lớn, muốn thủ tục đơn giản, sổ sách gọn.</li><li>Chủ hộ trực tiếp quản lý, không có nhu cầu gọi thêm vốn từ người ngoài.</li></ul>\n<p>Với nhóm doanh thu từ 1 tỷ đồng/năm trở xuống, hộ kinh doanh không phải nộp thuế GTGT, thuế TNCN, chỉ cần ghi sổ và thông báo doanh thu. Chi tiết tại <a href=\"/bai-viet/thue-ho-kinh-doanh-2026/\">cẩm nang thuế hộ kinh doanh năm 2026</a> và bài <a href=\"/bai-viet/thu-tuc-dang-ky-ho-kinh-doanh-2026/\">thủ tục đăng ký hộ kinh doanh năm 2026</a>.</p>\n<h2>Khi nào nên chọn công ty</h2>\n<p>Công ty TNHH phù hợp khi:</p>\n<ul><li>Khách hàng chủ yếu là doanh nghiệp, cần hóa đơn đầy đủ, ký hợp đồng thường xuyên.</li><li>Quy mô kinh doanh lớn, có nhiều rủi ro, muốn tách bạch tài sản gia đình và tài sản kinh doanh.</li><li>Có kế hoạch mở rộng, góp vốn cùng người khác, tham gia đấu thầu hoặc làm đại lý cho các hãng lớn.</li></ul>\n<p>Thủ tục cụ thể được hướng dẫn tại bài <a href=\"/bai-viet/thu-tuc-thanh-lap-cong-ty-tnhh-mot-thanh-vien/\">thủ tục thành lập công ty TNHH một thành viên</a>. Với doanh nghiệp siêu nhỏ, từ ngày 01/7/2026, chế độ kế toán đã được đơn giản hóa và cho phép bố trí người thân làm kế toán, xem bài <a href=\"/bai-viet/doanh-nghiep-sieu-nho-nguoi-than-lam-ke-toan/\">doanh nghiệp siêu nhỏ được để người nhà làm kế toán</a>.</p>\n<h2>Đang là hộ kinh doanh, có nên chuyển lên công ty</h2>\n<p>Nhiều hộ kinh doanh sau một thời gian phát triển sẽ cân nhắc chuyển lên công ty. Thời điểm phù hợp thường là khi doanh thu tăng mạnh, khách hàng doanh nghiệp nhiều lên, hoặc chủ hộ muốn giới hạn rủi ro tài sản. Quy trình và những lưu ý khi chuyển đổi có tại bài <a href=\"/bai-viet/chuyen-ho-kinh-doanh-len-doanh-nghiep/\">chuyển hộ kinh doanh lên doanh nghiệp</a>.</p>\n<h2>Ba câu hỏi giúp anh chị quyết định</h2>\n<ol><li><strong>Khách hàng chính của mình là ai?</strong> Người tiêu dùng tại địa phương hay doanh nghiệp, tổ chức?</li><li><strong>Mình chấp nhận rủi ro tài sản tới đâu?</strong> Có muốn tách bạch tài sản gia đình với hoạt động kinh doanh không?</li><li><strong>Trong 2–3 năm tới mình định phát triển thế nào?</strong> Giữ quy mô gia đình hay mở rộng, gọi thêm vốn?</li></ol>\n<p>Nếu câu trả lời nghiêng về khách hàng doanh nghiệp, quy mô lớn và kế hoạch mở rộng, công ty thường là lựa chọn phù hợp hơn. Ngược lại, hộ kinh doanh là khởi đầu gọn nhẹ và tiết kiệm.</p>\n<h2>HuyData có thể hỗ trợ gì</h2>\n<p>HuyData hỗ trợ <a href=\"/dich-vu/thanh-lap-ho-kinh-doanh/\">thành lập hộ kinh doanh</a> và <a href=\"/dich-vu/thanh-lap-doanh-nghiep/\">thành lập doanh nghiệp</a>: tư vấn chọn mô hình, chuẩn bị hồ sơ, theo dõi tới khi có kết quả và hướng dẫn những việc cần làm sau đó. Anh chị cứ nhắn Zalo, kể ngắn gọn kế hoạch kinh doanh, HuyData sẽ cùng anh chị chọn hướng phù hợp nhất.</p>"

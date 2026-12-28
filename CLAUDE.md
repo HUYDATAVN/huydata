@@ -1,10 +1,12 @@
-# CLAUDE.md — kho huydata.vn (bản v9)
+# CLAUDE.md — kho huydata.vn (bộ dựng v9, giao diện 10)
 
 > Claude Code đọc file này khi mở kho. Ghi đúng hiện trạng để phiên sau không bắt đầu lại từ đầu.
 
 ## Hiện trạng: bản v9 (từ 10/2026)
 
 Định vị (từ 28/12/2026): **"Vận hành tinh gọn. Cùng người kinh doanh, từ khởi sự đến quản lý."** Thủ tục mở hộ kinh doanh, công ty; logo, bảng hiệu; phần mềm doanh thu, kho, hóa đơn. **Đã bỏ Gói Đồng hành**: không mời "kiểm tra sổ", "nhắc hạn"; `/dong-hanh/` chuyển hướng về `/dich-vu/`.
+
+**Giao diện 10 "sợi chỉ" (Huy duyệt 28/12/2026)**: xanh #0D3B2E, thẫm #072C1E, vàng #FFD24A (chỉ trên nền xanh), vàng nâu #8A6212 (nhấn trên nền sáng); tựa Baloo 2, chữ Be Vietnam Pro; logo ngang `anh/v10/logo-*.svg`. Ảnh sợi chỉ mở trang chủ (`hero.scene:"soi-chi"`) và nằm sau mọi khối `cta`. Khối mới nhờ trường `look`: `cards` + `look:"chang"` (hai chặng Khởi sự, Quản lý), `products` + `look:"lon"` (lấy `card.head`, `card.more`). Khối `posts` ở trang chủ ghim bài bằng `slugs`; bỏ `slugs` thì tự lấy bài mới nhất. Trong bài viết, mục cuối "HuyData có thể hỗ trợ…" tự thành khung xanh kèm nút Zalo. Viết "cơ sở kinh doanh", "cơ sở" thay cho "tiệm".
 
 **Mọi trang là HTML tĩnh**, không còn lớp phủ SPA. Bộ dựng `hd-build.js` biến `noi-dung.json` thành toàn bộ trang.
 
