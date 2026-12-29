@@ -1,6 +1,6 @@
 {
  "version": 9,
- "updated": "2026-12-28T12:15:51.867Z",
+ "updated": "2026-12-29T21:44:20.470Z",
  "settings": {
   "brandName": "HuyData",
   "legalName": "Hộ kinh doanh HuyData",
@@ -128,7 +128,7 @@
     "h1": "Vận hành tinh gọn",
     "mark": "tinh gọn",
     "scene": "soi-chi",
-    "sub": "Cùng người kinh doanh, từ khởi sự đến quản lý.",
+    "sub": "Dữ liệu rõ ràng, kinh doanh vững vàng.",
     "doors": [
      {
       "label": "Nhắn Zalo 0917 324 328",
@@ -1419,18 +1419,31 @@
    "title": "Về HuyData",
    "navTitle": "Giới thiệu",
    "seo": {
-    "title": "Về HuyData: phần mềm sổ sách làm ở Chợ Lách, Vĩnh Long",
-    "desc": "HuyData có trụ sở tại Chợ Lách, Vĩnh Long, làm phần mềm sổ sách, hóa đơn và trực tiếp hướng dẫn khách hàng làm sổ cho đúng."
+    "title": "Giới thiệu HuyData: Vận hành tinh gọn",
+    "desc": "Dữ liệu rõ ràng, kinh doanh vững vàng. HuyData hỗ trợ hồ sơ thành lập, logo, mẫu bảng hiệu và phần mềm doanh thu, kho, hóa đơn điện tử."
    },
    "hero": {
     "eyebrow": "Giới thiệu",
     "h1": "Về HuyData",
-    "sub": "Phần mềm sổ sách, hóa đơn được làm ra từ công việc thật ở Chợ Lách, Vĩnh Long."
+    "sub": "Dữ liệu rõ ràng, kinh doanh vững vàng."
    },
    "blocks": [
     {
      "type": "split",
-     "title": "Câu chuyện của HuyData",
+     "anchor": "vhtg",
+     "title": "HuyData - Vận hành tinh gọn",
+     "image": {
+      "src": "/anh/v10/cuon-chi-roi-gon.jpg",
+      "alt": "Mớ chỉ rối nối bằng một sợi liền sang cuộn chỉ gọn",
+      "w": 1640,
+      "h": 607,
+      "frame": "plain"
+     },
+     "html": "<p>Đằng sau mỗi cơ sở kinh doanh còn nhiều việc phải lo: giấy tờ, doanh thu, hàng hóa, hóa đơn. Từng việc có thể không phức tạp, nhưng khi mỗi thứ nằm một nơi, chúng dễ quấn vào nhau như một cuộn chỉ rối. HuyData cùng anh chị tìm đúng đầu mối và sắp xếp lại cho hợp lý.</p><p>Lúc khởi sự, HuyData tư vấn chọn loại hình, hỗ trợ hồ sơ thành lập hộ kinh doanh hoặc doanh nghiệp, thiết kế logo, danh thiếp, mẫu bảng hiệu. Khi cơ sở đã hoạt động, HuyData có phần mềm ghi doanh thu, quản lý kho, tải và lưu hóa đơn điện tử, kèm hướng dẫn sử dụng.</p><p>Phạm vi công việc và chi phí được trao đổi trước khi thực hiện. Phần mềm có bản dùng thử. HuyData hỗ trợ từ xa qua Zalo, điện thoại và trực tiếp tại Vĩnh Long khi cần.</p><p>Đọc tiếp: <a href=\"/cau-chuyen-thuong-hieu/\">Câu chuyện thương hiệu HuyData</a></p>"
+    },
+    {
+     "type": "split",
+     "title": "Người làm ra phần mềm",
      "image": {
       "src": "/anh/v9/kho-pro-nhap-xuat-ton.jpg",
       "alt": "Kho Pro hiện báo cáo nhập – xuất – tồn và giá vốn bình quân (dữ liệu mẫu)",
@@ -1438,7 +1451,8 @@
       "w": 1280,
       "h": 800
      },
-     "html": "<p>HuyData có trụ sở tại ấp Bình An, xã Chợ Lách, tỉnh Vĩnh Long. Chúng tôi làm phần mềm sổ sách, hóa đơn và trực tiếp hướng dẫn khách hàng sử dụng, để việc quản lý số liệu của hộ kinh doanh, doanh nghiệp nhỏ trở nên đơn giản và đáng tin cậy hơn.</p><p>Người làm ra các phần mềm là anh Trần Quang Huy. Qua thời gian làm việc cùng sổ sách của hộ kinh doanh, anh hiểu rõ những chỗ người làm sổ hay gặp khó: hóa đơn tải thiếu mà không hay biết, kho lệch vì mỗi hóa đơn ghi một đơn vị tính, sổ doanh thu phải ngồi nhớ lại vào cuối tháng. Từ đó, anh tự học lập trình để làm ra những công cụ giải quyết đúng các vấn đề này.</p><p>Mỗi phần mềm trước khi đến tay khách hàng đều được dùng tại văn phòng HuyData với hóa đơn và sổ sách thật. Nhờ vậy, những chỗ chưa thuận tiện được phát hiện và hoàn thiện từ sớm.</p>"
+     "html": "<p>Người làm ra các phần mềm là anh Trần Quang Huy. Qua thời gian làm việc cùng sổ sách của hộ kinh doanh, anh hiểu rõ những chỗ người làm sổ hay gặp khó: hóa đơn tải thiếu mà không hay biết, kho lệch vì mỗi hóa đơn ghi một đơn vị tính, sổ doanh thu phải ngồi nhớ lại vào cuối tháng. Từ đó, anh tự học lập trình để làm ra những công cụ giải quyết đúng các vấn đề này.</p><p>Mỗi phần mềm trước khi đến tay khách hàng đều được dùng tại văn phòng HuyData với hóa đơn và sổ sách thật. Nhờ vậy, những chỗ chưa thuận tiện được phát hiện và hoàn thiện từ sớm.</p>",
+     "reverse": true
     },
     {
      "type": "cards",
@@ -1481,6 +1495,47 @@
      "type": "cta",
      "title": "Anh chị cần tư vấn? HuyData luôn sẵn lòng",
      "text": "Anh chị chỉ cần nhắn Zalo hoặc gọi 0917 324 328 và kể ngắn gọn công việc đang làm. HuyData sẽ tư vấn phần mềm hoặc dịch vụ phù hợp, hoàn toàn không ràng buộc.",
+     "buttons": [
+      {
+       "label": "Nhắn Zalo ngay",
+       "href": "zalo",
+       "style": "zalo"
+      },
+      {
+       "label": "Gọi 0917 324 328",
+       "href": "tel",
+       "style": "light",
+       "icon": "phone"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cau-chuyen-thuong-hieu",
+   "path": "cau-chuyen-thuong-hieu/",
+   "parent": "gioi-thieu",
+   "title": "Câu chuyện thương hiệu HuyData",
+   "navTitle": "Câu chuyện thương hiệu",
+   "seo": {
+    "title": "Câu chuyện thương hiệu HuyData: tên, logo, màu sắc",
+    "desc": "Vì sao HuyData chọn slogan “Vận hành tinh gọn”, logo chữ H mang dáng chữ D và ba màu xanh đậm, vàng, trắng."
+   },
+   "hero": {
+    "eyebrow": "Giới thiệu",
+    "h1": "Câu chuyện thương hiệu HuyData",
+    "sub": "HuyData - Vận hành tinh gọn. Dữ liệu rõ ràng, kinh doanh vững vàng.",
+    "doors": []
+   },
+   "blocks": [
+    {
+     "type": "text",
+     "html": "<p>Kinh doanh không chỉ là bán được hàng. Đằng sau mỗi cơ sở còn nhiều việc phải lo: giấy tờ, doanh thu, hàng hóa, hóa đơn và những con số cần theo dõi mỗi ngày.</p><p>HuyData ra đời với mong muốn giúp những việc ấy trở nên đơn giản, rõ ràng và dễ quản lý hơn, để người kinh doanh nắm được tình hình của mình và vững tâm làm ăn. Thương hiệu được xây dựng từ một ý gần gũi: khi công việc đang rối, trước hết hãy tìm đúng đầu mối, rồi sắp xếp lại cho hợp lý.</p><p>Ý ấy có mặt trong tên gọi, slogan, logo và màu sắc của HuyData.</p><h2>1. Từ cuộn chỉ rối đến vận hành tinh gọn</h2><p>Người làm kinh doanh thường rất rành sản phẩm và nghề của mình. Phần tốn thời gian lại hay nằm ở những việc xung quanh: hôm nay bán được bao nhiêu, trong kho còn những gì, hóa đơn tháng trước lưu ở đâu, thủ tục cần chuẩn bị thế nào.</p><p>Từng việc riêng lẻ có thể không phức tạp. Nhưng khi nhiều việc đến cùng lúc, thông tin mỗi thứ nằm một nơi, chúng dễ quấn vào nhau như một cuộn chỉ rối, muốn gỡ mà không biết bắt đầu từ đâu.</p><p>HuyData chọn hình ảnh ấy để mở đầu câu chuyện của mình. Một bên là mớ chỉ rối, một bên là cuộn chỉ gọn, nối hai bên là một sợi chỉ liền. Vẫn là sợi chỉ ấy, chỉ khác là đã tìm được đầu mối và cuộn lại ngay ngắn.</p><figure><img src=\"/anh/v10/cuon-chi-roi-gon.jpg\" alt=\"Mớ chỉ rối nối bằng một sợi liền sang cuộn chỉ gọn\" width=\"1640\" height=\"607\" loading=\"lazy\" decoding=\"async\"></figure><p>Gỡ rối không nhất thiết phải thêm việc hay thêm công cụ. Điều cần trước là tìm đúng chỗ bắt đầu, hiểu rõ những gì mình đang có và sắp xếp lại cho hợp lý. Đó là cách HuyData làm việc cùng người kinh doanh: dùng dữ liệu, công cụ và sự hỗ trợ thiết thực để gỡ từng chỗ vướng, cho công việc hằng ngày rõ ràng và nhẹ nhàng hơn.</p><p>Người kinh doanh cũng như sợi chỉ ấy: vẫn con người đó, sản phẩm đó, nguồn lực đó. Khi công việc được sắp xếp tốt hơn, anh chị chủ động hơn trong quản lý và có thêm thời gian cho điều quan trọng.</p><h2>2. Tên thương hiệu HuyData</h2><p>Tên HuyData ghép từ hai chữ: Huy và Data.</p><p>Huy là tên người sáng lập, người trực tiếp xây dựng và chịu trách nhiệm với thương hiệu. Data là dữ liệu: doanh thu, hàng hóa, hóa đơn, chi phí, những con số cho biết một cơ sở đang hoạt động ra sao.</p><p>Phần mềm có thể tính rất nhanh, nhưng con số chỉ có ích khi người kinh doanh hiểu nó đang nói điều gì và biết dùng nó vào việc gì.</p><p>Vì vậy, HuyData cung cấp công cụ và luôn kèm theo phần hướng dẫn. Data là cơ sở rõ ràng để dựa vào; Huy là sự gần gũi và trách nhiệm của người hỗ trợ.</p><h2>3. Slogan: Vận hành tinh gọn</h2><p>Vận hành là những công việc diễn ra mỗi ngày để cơ sở hoạt động ổn định: bán hàng, ghi doanh thu, nhập xuất hàng hóa, quản lý hóa đơn.</p><p>Tinh gọn là sắp xếp những việc đó hợp lý hơn: bớt thao tác trùng lặp, bớt thời gian tìm kiếm, dữ liệu có thứ tự và cần thì tra ra ngay.</p><p>Tinh gọn không có nghĩa là làm qua loa. Giấy tờ vẫn phải đầy đủ, số liệu vẫn phải chính xác, quy trình vẫn phải rõ ràng. Phần được bỏ đi là những thao tác thừa.</p><p>Chẳng hạn, một khoản doanh thu chỉ cần ghi một lần, ở một nơi, thay vì chép vào nhiều sổ. Hóa đơn được lưu chung một chỗ để tra cứu, thay vì phải tìm từng tờ.</p><p>Nhờ vậy, người kinh doanh bớt thời gian cho việc vụn vặt và có thêm thời gian cho công việc chính của mình.</p><h2>4. Dữ liệu rõ ràng, kinh doanh vững vàng</h2><p>Slogan nói về cách làm. Dòng này nói về điều anh chị nhận được từ cách làm ấy.</p><p>Dữ liệu rõ ràng là khi cần thì có câu trả lời: hôm nay bán được bao nhiêu, mặt hàng nào sắp hết, hóa đơn tháng trước nằm ở đâu. Anh chị không phải lật từng cuốn sổ hay ngồi nhớ lại.</p><p>Kinh doanh vững vàng bắt đầu từ những câu trả lời đó. Biết món nào bán chạy thì nhập thêm cho đúng. Biết trong kho còn bao nhiêu thì khỏi mua trùng. Giấy tờ sắp xếp từ đầu thì lúc cần có sẵn để dùng.</p><p>Buôn bán vẫn có tháng đông, tháng vắng, và dữ liệu không thay đổi được điều đó. Nhưng khi nhìn rõ tình hình của mình, anh chị tính toán có căn cứ hơn và ít bị động hơn.</p><div class=\"bang\"><table><thead><tr><th scope=\"col\">Khi anh chị</th><th scope=\"col\">HuyData hỗ trợ</th><th scope=\"col\">Anh chị có được</th></tr></thead><tbody><tr><td>Chuẩn bị mở cơ sở</td><td>Tư vấn chọn loại hình; hỗ trợ hồ sơ thành lập hộ kinh doanh hoặc doanh nghiệp; thiết kế logo, danh thiếp, mẫu bảng hiệu và các ấn phẩm cần thiết.</td><td>Chọn được loại hình phù hợp, hồ sơ chuẩn bị đầy đủ, hình ảnh cơ sở thống nhất ngay từ đầu.</td></tr><tr><td>Đang kinh doanh</td><td>Phần mềm ghi doanh thu, quản lý kho, tải và lưu hóa đơn điện tử; hướng dẫn sử dụng.</td><td>Biết mình bán được bao nhiêu, trong kho còn gì, hóa đơn lưu ở đâu.</td></tr></tbody></table></div><p>Dù mới chuẩn bị mở cơ sở hay đã kinh doanh nhiều năm, anh chị vẫn là người hiểu rõ nhất sản phẩm, khách hàng và công việc của mình, nên cũng là người quyết định. HuyData cung cấp công cụ, dữ liệu và sự hỗ trợ để quyết định ấy có chỗ dựa.</p><h2>5. Logo: Tinh gọn từ những điều cơ bản</h2><p>Logo HuyData bắt đầu từ một khối vàng đặc. Tạo hai khoảng khuyết nhỏ ở phía trên và phía dưới, chữ H hiện ra. Đường cong bên phải gợi chữ D, nên Huy và Data cùng có mặt trong một biểu tượng.</p><figure style=\"background:#0D3B2E;border-radius:12px;padding:56px 24px\"><img src=\"/anh/v10/logo-nen-toi.svg\" alt=\"Logo HuyData vàng trên nền xanh đậm\" width=\"380\" height=\"84\" style=\"border:0;border-radius:0;max-width:100%\" loading=\"lazy\" decoding=\"async\"></figure><p>Logo không thêm chi tiết nào để thành hình. Chỉ cần bỏ đi phần không cần thiết, hình ảnh cốt lõi tự hiện rõ. Đó cũng là tinh thần “vận hành tinh gọn” mà HuyData theo đuổi: sắp xếp lại để công việc đơn giản và hiệu quả hơn.</p><h2>6. Màu sắc: Ba giá trị trong một bản sắc</h2><p>HuyData dùng ba màu: xanh đậm, vàng và trắng. Mỗi màu mang một giá trị mà thương hiệu theo đuổi.</p><div style=\"border:1px solid #C5D3CC;border-radius:12px;overflow:hidden;margin:0 0 20px\"><div style=\"background:#0D3B2E;color:#fff;padding:22px 26px;border-bottom:1px solid #0D3B2E\"><h3 style=\"margin:0;color:inherit\">Xanh đậm: Vững nền tảng</h3><span style=\"font-size:15.5px\">#0D3B2E</span></div><p style=\"margin:0;padding:20px 26px\">Xanh đậm là màu nền của thương hiệu, tượng trưng cho sự vững vàng, tin cậy và bền bỉ. Sắc xanh trầm cũng gợi hình ảnh vườn cây: rễ bám sâu thì cây mới qua được mưa nắng. Việc kinh doanh cũng vậy, nền tảng có chắc thì mới đi được xa. Vì thế, những công cụ HuyData làm ra phải kỹ càng, thiết thực và dùng được lâu dài.</p></div><div style=\"border:1px solid #C5D3CC;border-radius:12px;overflow:hidden;margin:0 0 20px\"><div style=\"background:#FFD24A;color:#0D3B2E;padding:22px 26px;border-bottom:1px solid #FFD24A\"><h3 style=\"margin:0;color:inherit\">Vàng: Khai mở giá trị</h3><span style=\"font-size:15.5px\">#FFD24A</span></div><p style=\"margin:0;padding:20px 26px\">Màu vàng gợi ánh nắng, sự khởi đầu và thành quả của lao động. Đây là màu của logo và những điểm nhấn quan trọng. HuyData mong giúp người kinh doanh nhìn rõ hơn những giá trị mình đang có, từ đó dùng tốt nguồn lực và đưa ra quyết định phù hợp.</p></div><div style=\"border:1px solid #C5D3CC;border-radius:12px;overflow:hidden;margin:0 0 20px\"><div style=\"background:#fff;color:#0D3B2E;padding:22px 26px;border-bottom:1px solid #C5D3CC\"><h3 style=\"margin:0;color:inherit\">Trắng: Minh bạch thông tin</h3><span style=\"font-size:15.5px\">#FFFFFF</span></div><p style=\"margin:0;padding:20px 26px\">Màu trắng tượng trưng cho sự rõ ràng, trung thực. Mỗi con số cần có ý nghĩa, mỗi thông tin cần có căn cứ, mỗi công việc cần được trình bày dễ hiểu. Khi dữ liệu rời rạc trở nên rõ ràng, người kinh doanh nhìn đúng tình hình và chủ động hơn trong quản lý.</p></div><p>Ba màu đặt cạnh nhau cũng kể lại dòng chữ dưới slogan: trắng là dữ liệu rõ ràng, xanh đậm là kinh doanh vững vàng, còn vàng là giá trị anh chị làm ra từ công việc của mình.</p><h2>7. Khi anh chị làm việc với HuyData</h2><p>Thương hiệu còn được nhận ra qua cách phục vụ khách hàng. HuyData giữ ba nguyên tắc:</p><ul><li><strong>Rõ ràng ngay từ đầu:</strong> Phạm vi công việc, nội dung hỗ trợ và chi phí được trao đổi trước khi thực hiện.</li><li><strong>Dùng thử trước khi quyết định:</strong> Phần mềm có bản dùng thử để anh chị xem có hợp với công việc của mình không.</li><li><strong>Có người đồng hành:</strong> Hỗ trợ từ xa qua Zalo, điện thoại và trực tiếp tại Vĩnh Long khi cần.</li></ul><p>Mỗi cơ sở có quy mô, cách làm việc và khó khăn khác nhau. Vì vậy, HuyData bắt đầu từ vấn đề thực tế của anh chị rồi mới chọn công cụ phù hợp.</p>"
+    },
+    {
+     "type": "cta",
+     "title": "HuyData - Vận hành tinh gọn",
+     "text": "Nếu anh chị đang có một việc chưa biết gỡ từ đâu, hãy nhắn Zalo 0917 324 328 và kể chỗ đang vướng. HuyData sẽ cùng anh chị tìm cách giải quyết từ chính chỗ đó.",
      "buttons": [
       {
        "label": "Nhắn Zalo ngay",
